@@ -1,0 +1,94 @@
+{
+  "smartLockerName": "PARISH-001",
+  "smartLockerSerial": "parish-example",
+  "baseHeight": 8,
+  "compartmentCount": 42,
+  "latchCount": 42,
+  "lock": {
+    "controllers": [
+      {
+        "cu": "1",
+        "latchCount": 42
+      }
+    ]
+  },
+  "power": {
+    "controllers": [
+      {
+        "circuitId": "1",
+        "voltage": 120,
+        "outletCount": 20
+      }
+    ]
+  },
+  "columns": [
+    {
+      "columnId": 1,
+      "compartments": [
+        {"width": 1, "height": 1, "doorType": "solid" },
+        {"width": 1, "height": 1, "doorType": "solid" },
+        {"width": 1, "height": 1, "doorType": "solid" },
+        {"width": 1, "height": 1, "doorType": "solid" },
+        {"width": 1, "height": 1, "doorType": "solid" },
+        {"width": 1, "height": 1, "doorType": "solid" },
+        {"width": 1, "height": 1, "doorType": "solid" },
+        {"width": 1, "height": 1, "doorType": "solid" },
+        {"width": 1, "height": 4, "doorType": "solid" },
+        {"width": 1, "height": 4, "doorType": "solid" },
+        {"width": 1, "height": 4, "doorType": "solid" },
+        {"width": 1, "height": 4, "doorType": "solid" }
+      ]
+    },
+    {
+      "columnId": 2,
+      "compartments": [
+        {"width": 2, "height": 2, "doorType": "solid" },
+        {"width": 2, "height": 2, "doorType": "solid" },
+        {"width": 1, "height": 4, "doorType": "solid" },
+        {"width": 1, "height": 4, "doorType": "solid" },
+        {"width": 1, "height": 4, "doorType": "solid" },
+        {"width": 1, "height": 4, "doorType": "solid" }
+      ]
+    },
+    {
+      "columnId": 3,
+      "compartments": [
+        {"isTerminal": true, "width": 2, "height": 4, "hasRfidTap": true},
+        {"width": 2, "height": 2, "doorType": "solid" },
+        {"width": 2, "height": 2, "doorType": "solid" },
+        {"width": 1, "height": 4, "doorType": "solid" },
+        {"width": 1, "height": 4, "doorType": "solid" }
+      ]
+    },
+    {
+      "columnId": 4,
+      "compartments": [
+        {"width": 2, "height": 1, "doorType": "solid" },
+        {"width": 2, "height": 1, "doorType": "solid" },
+        {"width": 2, "height": 1, "doorType": "solid" },
+        {"width": 2, "height": 1, "doorType": "solid" },
+        {"width": 2, "height": 1, "doorType": "solid" },
+        {"width": 2, "height": 1, "doorType": "solid" },
+        {"width": 2, "height": 1, "doorType": "solid" },
+        {"width": 2, "height": 1, "doorType": "solid" },
+        {"width": 1, "height": 4, "doorType": "solid" },
+        {"width": 1, "height": 4, "doorType": "solid" }
+      ]
+    },
+    {
+      "columnId": 5,
+      "compartments": [
+        {"width": 2, "height": 1, "doorType": "solid" },
+        {"width": 2, "height": 1, "doorType": "solid" },
+        {"width": 2, "height": 1, "doorType": "solid" },
+        {"width": 2, "height": 1, "doorType": "solid" },
+        {"width": 2, "height": 1, "doorType": "solid" },
+        {"width": 2, "height": 1, "doorType": "solid" },
+        {"width": 2, "height": 1, "doorType": "solid" },
+        {"width": 2, "height": 1, "doorType": "solid" },
+        {"width": 1, "height": 4, "doorType": "solid" },
+        {"width": 1, "height": 4, "doorType": "solid" }
+      ]
+    }
+  ]
+}

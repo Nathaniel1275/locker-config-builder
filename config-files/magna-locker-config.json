@@ -1,0 +1,132 @@
+{
+  "smartLockerName": "MAGNA-001",
+  "smartLockerSerial": "magna-example",
+  "baseHeight": 2,
+  "compartmentCount": 20,
+  "latchCount": 20,
+  "lock": {
+    "controllers": [
+      {
+        "cu": "1",
+        "latchCount": 20
+      }
+    ]
+  },
+  "power": {
+    "controllers": [
+      {
+        "circuitId": "1",
+        "voltage": 120,
+        "outletCount": 20
+      }
+    ]
+  },
+  "usb": {
+    "controllers" : [
+      {
+        "serial": "1",
+        "portCount": 16
+      },
+      {
+        "serial": "2",
+        "portCount": 4
+      }
+    ]
+  },
+  "rfid": {
+    "readers": [
+      {
+        "id": "AdvanReader-m4-160-magna",
+        "portCount": 4,
+        "ports": [
+          {
+            "port": 1,
+            "multiplexer": {
+              "id": "1",
+              "portCount": 16,
+              "ports": [
+                {"port": 1, "antenna": {"id": 1}},
+                {"port": 2, "antenna": {"id": 2}},
+                {"port": 3, "antenna": {"id": 3}},
+                {"port": 4, "antenna": {"id": 4}},
+                {"port": 5, "antenna": {"id": 5}},
+                {"port": 6, "antenna": {"id": 6}},
+                {"port": 7, "antenna": {"id": 7}},
+                {"port": 8, "antenna": {"id": 8}},
+                {"port": 9, "antenna": {"id": 9}},
+                {"port": 10, "antenna": {"id": 10}},
+                {"port": 11, "antenna": {"id": 11}},
+                {"port": 12, "antenna": {"id": 12}},
+                {"port": 13, "antenna": {"id": 13}},
+                {"port": 14, "antenna": {"id": 14}},
+                {"port": 15, "antenna": {"id": 15}},
+                {"port": 16, "antenna": {"id": 16}}
+              ]
+            }
+          },
+          {
+            "port": 2,
+            "multiplexer": {
+              "id": "2",
+              "portCount": 16,
+              "ports": [
+                {"port": 1, "antenna": {"id": 17}},
+                {"port": 2, "antenna": {"id": 18}},
+                {"port": 3, "antenna": {"id": 19}},
+                {"port": 4, "antenna": {"id": 20}},
+                {"port": 5},
+                {"port": 6},
+                {"port": 7},
+                {"port": 8},
+                {"port": 9},
+                {"port": 10},
+                {"port": 11},
+                {"port": 12},
+                {"port": 13},
+                {"port": 14},
+                {"port": 15},
+                {"port": 16}
+              ]
+            }
+          },
+          {"port": 3},
+          {"port": 4}
+        ]
+      }
+    ]
+  },
+  "columns": [
+    {
+      "columnId": 1,
+      "compartments": [
+        {"width": 1, "height": 2, "doorType": "solid", "latchCu": "1-1",  "powerOutlet": "1-1",  "isPluggedIn": true,  "usbPorts": [{"port": "1-1", "device": "A493"}],  "rfidAntenna": 1, "rfidTags": ["234039390102923039303", "12309493030303030234"]},
+        {"width": 1, "height": 2, "doorType": "solid", "latchCu": "1-2",  "powerOutlet": "1-2",  "isPluggedIn": true,  "usbPorts": [{"port": "1-2", "device": "B7C2"}],  "rfidAntenna": 2, "rfidTags": []},
+        {"width": 1, "height": 2, "doorType": "solid", "latchCu": "1-3",  "powerOutlet": "1-3",  "isPluggedIn": false, "usbPorts": [{"port": "1-3", "device": "I"}],     "rfidAntenna": 3, "rfidTags": ["345012938472019384756"]},
+        {"width": 1, "height": 2, "doorType": "solid", "latchCu": "1-4",  "powerOutlet": "1-4",  "isPluggedIn": true,  "usbPorts": [{"port": "1-4", "device": "D1E9"}],  "rfidAntenna": 4, "rfidTags": ["192837465019283746501"]},
+        {"width": 1, "height": 2, "doorType": "solid", "latchCu": "1-5",  "powerOutlet": "1-5",  "isPluggedIn": false, "usbPorts": [{"port": "1-5", "device": ""}],      "rfidAntenna": 5, "rfidTags": ["847562910384756291038"]},
+        {"width": 1, "height": 2, "doorType": "solid", "latchCu": "1-6",  "powerOutlet": "1-6",  "isPluggedIn": true,  "usbPorts": [{"port": "1-6", "device": ""}],      "rfidAntenna": 6, "rfidTags": ["562910384756291038475", "738291046578291046572"]},
+        {"width": 1, "height": 2, "doorType": "solid", "latchCu": "1-7",  "powerOutlet": "1-7",  "isPluggedIn": false, "usbPorts": [{"port": "1-7", "device": "F45A"}], "rfidAntenna": 7, "rfidTags": []},
+        {"width": 1, "height": 2, "doorType": "solid", "latchCu": "1-8",  "powerOutlet": "1-8",  "isPluggedIn": false, "usbPorts": [{"port": "1-8", "device": ""}],     "rfidAntenna": 8, "rfidTags": []},
+        {"width": 1, "height": 2, "doorType": "solid", "latchCu": "1-9",  "powerOutlet": "1-9",  "isPluggedIn": true,  "usbPorts": [{"port": "1-9", "device": ""}],     "rfidAntenna": 9, "rfidTags": ["192038475610293847562"]},
+        {"width": 1, "height": 2, "doorType": "solid", "latchCu": "1-10", "powerOutlet": "1-10", "isPluggedIn": true,  "usbPorts": [{"port": "1-10", "device": "3C8B"}], "rfidAntenna": 10, "rfidTags": ["847562910384756291038", "201938475610293847562"]},
+        {"width": 1, "height": 2, "doorType": "solid", "latchCu": "1-11", "powerOutlet": "1-11", "isPluggedIn": false, "usbPorts": [{"port": "1-11", "device": "9A12"}], "rfidAntenna": 11, "rfidTags": []},
+        {"width": 1, "height": 2, "doorType": "solid", "latchCu": "1-12", "powerOutlet": "1-12", "isPluggedIn": true,  "usbPorts": [{"port": "1-12", "device": ""}],     "rfidAntenna": 12, "rfidTags": ["938475610293847561029"]}
+
+      ]
+    },
+    {
+      "columnId": 2,
+      "compartments": [
+        {"isTerminal": true, "width": 2, "height": 4, "hasRfidTap": true},
+        {"width": 1, "height": 2, "doorType": "solid", "latchCu": "1-13", "powerOutlet": "1-13", "isPluggedIn": false, "usbPorts": [{"port": "1-13", "device": "E6F3"}], "rfidAntenna": 13, "rfidTags": []},
+        {"width": 1, "height": 2, "doorType": "solid", "latchCu": "1-14", "powerOutlet": "1-14", "isPluggedIn": true,  "usbPorts": [{"port": "1-14", "device": ""}],     "rfidAntenna": 14, "rfidTags": []},
+        {"width": 1, "height": 2, "doorType": "solid", "latchCu": "1-15", "powerOutlet": "1-15", "isPluggedIn": false, "usbPorts": [{"port": "1-15", "device": ""}], "rfidAntenna": 15, "rfidTags": ["475610293847561029384"]},
+        {"width": 1, "height": 2, "doorType": "solid", "latchCu": "1-16", "powerOutlet": "1-16", "isPluggedIn": true,  "usbPorts": [{"port": "1-16", "device": "2B7D"}], "rfidAntenna": 16, "rfidTags": ["102938475610293847561"]},
+        {"width": 1, "height": 2, "doorType": "solid", "latchCu": "2-1", "powerOutlet": "1-17", "isPluggedIn": false, "usbPorts": [{"port": "2-1", "device": ""}], "rfidAntenna": 17, "rfidTags": ["839475610293847561029", "284756102938475610293"]},
+        {"width": 1, "height": 2, "doorType": "solid", "latchCu": "2-2", "powerOutlet": "1-18", "isPluggedIn": true,  "usbPorts": [{"port": "2-2", "device": ""}], "rfidAntenna": 18, "rfidTags": ["756102938475610293847"]},
+        {"width": 1, "height": 2, "doorType": "solid", "latchCu": "2-3", "powerOutlet": "1-19", "isPluggedIn": true,  "usbPorts": [{"port": "2-3", "device": "85C4"}], "rfidAntenna": 19, "rfidTags": []},
+        {"width": 1, "height": 2, "doorType": "solid", "latchCu": "2-4", "powerOutlet": "1-20", "isPluggedIn": false, "usbPorts": [{"port": "2-4", "device": ""}], "rfidAntenna": 20, "rfidTags": ["610293847561029384756"]}
+      ]
+    }
+  ]
+}

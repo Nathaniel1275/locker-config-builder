@@ -1,0 +1,225 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "smartLockerName": {"type": "string"},
+    "smartLockerSerial": {"type": "string"},
+    "baseHeight": {"type": "integer"},
+    "compartmentCount": {"type": "integer"},
+    "latchCount": {"type": "integer"},
+    "lock": {
+      "type": "object",
+      "properties": {
+        "controllers" : {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties" : {
+              "cu" : { "type": "string"},
+              "latchCount" : {"type":  "integer"}
+            },
+            "required": ["cu", "latchCount"],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": ["controllers"],
+      "additionalProperties": false
+    },
+    "power": {
+      "type": "object",
+      "properties": {
+        "controllers": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "circuitId": {"type": "string"},
+              "voltage": {"type": "integer"},
+              "outletCount": {"type": "integer"}
+            },
+            "required": ["circuitId", "voltage", "outletCount"],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": ["controllers"],
+      "additionalProperties": false
+    },
+    "usb": {
+      "type": "object",
+      "properties": {
+        "controllers": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "serial": {"type": "string"},
+              "portCount": {"type": "integer", "maximum": 16}
+            },
+            "required": ["serial", "portCount"],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": ["controllers"],
+      "additionalProperties": false
+    },
+    "rfid": {
+      "type": "object",
+      "properties": {
+        "readers": {
+          "type": "array",
+          "items" : {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "portCount": {
+                "type": "integer"
+              },
+              "ports": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "port": {"type": "integer"},
+                    "multiplexer": {
+                      "type": "object",
+                      "properties": {
+                        "id": {"type": "string"},
+                        "portCount": {"type": "integer"},
+                        "ports": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "port": {"type": "integer"},
+                              "antenna": {
+                                "type": "object",
+                                "properties": {
+                                  "id": {
+                                    "type": "integer"
+                                  }
+                                },
+                                "required": ["id"],
+                                "additionalProperties": false
+                              }
+                            },
+                            "required": ["port"],
+                            "additionalProperties": false
+                          }
+                        }
+                      },
+                      "required": ["id", "portCount", "ports"],
+                      "additionalProperties": false
+                    }
+                  },
+                  "required": ["port"],
+                  "additionalProperties": false
+                }
+              }
+            },
+            "required": ["id", "portCount", "ports"],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": ["readers"],
+      "additionalProperties": false
+    },
+    "columns": {
+      "type": "array",
+      "items": {
+        "type":"object",
+        "properties": {
+          "columnId": {
+            "type": "integer"
+          },
+          "compartments": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "isTerminal": {
+                  "type": "boolean"
+                },
+                "width": {
+                  "type": "integer"
+                },
+                "height": {
+                  "type": "integer"
+                },
+                "doorType": {
+                  "type": "string"
+                },
+                "hasRfidTap": {
+                  "type": "boolean"
+                },
+                "latchCu": {
+                  "type": "string"
+                },
+                "powerOutlet": {
+                  "type": "string"
+                },
+                "isPluggedIn": {
+                  "type": "boolean"
+                },
+                "usbPorts": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "port": {"type": "string"},
+                      "device": {"type": "string"}
+                    },
+                    "required": ["port", "device"],
+                    "additionalProperties": false
+                  }
+                },
+                "rfidAntenna": {
+                  "type": "integer"
+                },
+                "rfidTags": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              },
+              "required": [
+                "width",
+                "height"
+              ],
+              "allOf": [
+                {
+                  "if": {
+                    "not": {
+                      "required": [
+                        "isTerminal"
+                      ]
+                    }
+                  },
+                  "then": {
+                    "required": [
+                      "doorType"
+                    ]
+                  }
+                }
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "columnId",
+          "compartments"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": ["smartLockerName", "smartLockerSerial", "lock"],
+  "additionalProperties": false
+}

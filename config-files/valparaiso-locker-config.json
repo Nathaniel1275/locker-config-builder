@@ -1,0 +1,244 @@
+{
+  "smartLockerName": "TEMPLATE-001",
+  "smartLockerSerial": "template-example",
+  "baseHeight": 2,
+  "compartmentCount": 4,
+  "latchCount": 4,
+  "lock": {
+    "controllers": [
+      {
+        "cu": "1",
+        "latchCount": 54
+      }
+    ]
+  },
+  "usb": {
+    "controllers": [
+      {
+        "serial": "1",
+        "portCount": 16
+      },
+      {
+        "serial": "2",
+        "portCount": 16
+      },
+      {
+        "serial": "3",
+        "portCount": 16
+      },
+      {
+        "serial": "4",
+        "portCount": 16
+      },
+      {
+        "serial": "5",
+        "portCount": 16
+      },
+      {
+        "serial": "6",
+        "portCount": 16
+      },
+      {
+        "serial": "7",
+        "portCount": 16
+      },
+      {
+        "serial": "8",
+        "portCount": 16
+      }
+
+    ]
+  },
+  "rfid": {
+    "readers": [
+      {
+        "id": "AdvanReader-template",
+        "portCount": 4,
+        "ports": [
+          {
+            "port": 1,
+            "multiplexer": {
+              "id": "1",
+              "portCount": 16,
+              "ports": [
+                {"port": 1, "antenna": {"id": 1}},
+                {"port": 2, "antenna": {"id": 2}},
+                {"port": 3, "antenna": {"id": 3}},
+                {"port": 4, "antenna": {"id": 4}},
+                {"port": 5, "antenna": {"id": 5}} ,
+                {"port": 6, "antenna": {"id": 6}},
+                {"port": 7, "antenna": {"id": 7}},
+                {"port": 8, "antenna": {"id": 8}},
+                {"port": 9, "antenna": {"id": 9}},
+                {"port": 10, "antenna": {"id": 10}},
+                {"port": 11, "antenna": {"id": 11}},
+                {"port": 12, "antenna": {"id": 12}},
+                {"port": 13, "antenna": {"id": 13}},
+                {"port": 14, "antenna": {"id": 14}},
+                {"port": 15, "antenna": {"id": 15}},
+                {"port": 16, "antenna": {"id": 16}}
+              ]
+            }
+          },
+          {
+            "port": 2,
+            "multiplexer": {
+              "id": "2",
+              "portCount": 16,
+              "ports": [
+                {"port": 1, "antenna": {"id": 17}},
+                {"port": 2, "antenna": {"id": 18}},
+                {"port": 3, "antenna": {"id": 19}},
+                {"port": 4, "antenna": {"id": 20}},
+                {"port": 5, "antenna": {"id": 21}},
+                {"port": 6, "antenna": {"id": 22}},
+                {"port": 7, "antenna": {"id": 23}},
+                {"port": 8, "antenna": {"id": 24}},
+                {"port": 9, "antenna": {"id": 25}},
+                {"port": 10, "antenna": {"id": 26}},
+                {"port": 11, "antenna": {"id": 27}},
+                {"port": 12, "antenna": {"id": 28}},
+                {"port": 13, "antenna": {"id": 29}},
+                {"port": 14, "antenna": {"id": 30}},
+                {"port": 15, "antenna": {"id": 31}},
+                {"port": 16, "antenna": {"id": 32}}
+              ]
+            }
+          },
+          {
+            "port": 3,
+            "multiplexer": {
+              "id": "3",
+              "portCount": 16,
+              "ports": [
+                {"port": 1, "antenna": {"id": 33}},
+                {"port": 2, "antenna": {"id": 34}},
+                {"port": 3, "antenna": {"id": 35}},
+                {"port": 4, "antenna": {"id": 36}},
+                {"port": 5, "antenna": {"id": 37}},
+                {"port": 6, "antenna": {"id": 38}},
+                {"port": 7, "antenna": {"id": 39}},
+                {"port": 8, "antenna": {"id": 40}},
+                {"port": 9, "antenna": {"id": 41}},
+                {"port": 10, "antenna": {"id": 42}},
+                {"port": 11, "antenna": {"id": 43}},
+                {"port": 12, "antenna": {"id": 44}},
+                {"port": 13, "antenna": {"id": 45}},
+                {"port": 14, "antenna": {"id": 46}},
+                {"port": 15, "antenna": {"id": 47}},
+                {"port": 16, "antenna": {"id": 48}}
+              ]
+            }
+          },
+          {
+            "port": 4,
+            "multiplexer": {
+              "id": "4",
+              "portCount": 6,
+              "ports": [
+                {"port": 1, "antenna": {"id": 49}},
+                {"port": 2, "antenna": {"id": 50}},
+                {"port": 3, "antenna": {"id": 51}},
+                {"port": 4, "antenna": {"id": 52}},
+                {"port": 5, "antenna": {"id": 53}},
+                {"port": 6, "antenna": {"id": 54}}
+              ]
+            }
+          }
+
+        ]
+      }
+    ]
+  },
+  "columns": [
+    {
+      "columnId": 1,
+      "compartments": [
+        {"width": 1, "height": 1, "doorType": "clear", "latchCu": "1-1", "usbPorts": [{"port": "1-1", "device": "iPad-Air-A2316"}], "rfidAntenna": 1, "rfidTags": ["E2801160600002054D8AC3D5F"]},
+        {"width": 1, "height": 1, "doorType": "clear", "latchCu": "1-2", "usbPorts": [], "rfidAntenna": 2, "rfidTags": []},
+        {"width": 2, "height": 1, "doorType": "clear", "latchCu": "1-3", "usbPorts": [{"port": "1-3", "device": "Pixel-7-Pro"}, {"port": "1-4", "device": "USB-C-Charger"}], "rfidAntenna": 3, "rfidTags": ["E28011606000020412AB7711", "E28011606000020412AB7712"]},
+        {"width": 1, "height": 1, "doorType": "clear", "latchCu": "1-5", "usbPorts": [], "rfidAntenna": 5, "rfidTags": ["TAG-VALPO-0005-A4F2"]},
+        {"width": 1, "height": 1, "doorType": "clear", "latchCu": "1-6", "usbPorts": [{"port": "1-7", "device": "iPhone-15-Pro"}], "rfidAntenna": 6, "rfidTags": ["E280116060000204AAFE0006"]},
+        {"width": 1, "height": 1, "doorType": "clear", "latchCu": "1-7", "usbPorts": [], "rfidAntenna": 7, "rfidTags": []},
+        {"width": 1, "height": 1, "doorType": "clear", "latchCu": "1-8", "usbPorts": [{"port": "1-9", "device": "Galaxy-S24"}, {"port": "1-10", "device": "Galaxy-S24-Case"}, {"port": "1-11", "device": "PowerBank-10kmah"}], "rfidAntenna": 8, "rfidTags": ["E28011606000020412AB8801", "E28011606000020412AB8802", "E28011606000020412AB8803"]},
+        {"width": 1, "height": 1, "doorType": "clear", "latchCu": "1-9", "usbPorts": [], "rfidAntenna": 9, "rfidTags": ["EMPTY-SLOT-MARKER-09"]},
+        {"width": 1, "height": 1, "doorType": "clear", "latchCu": "1-10", "usbPorts": [{"port": "1-12", "device": "Honeywell-CT45"}], "rfidAntenna": 10, "rfidTags": []},
+        {"width": 1, "height": 1, "doorType": "clear", "latchCu": "1-11", "usbPorts": [{"port": "1-13", "device": "iPad-Mini-Gen6"}], "rfidAntenna": 11, "rfidTags": ["E280116060000204CC110011"]},
+        {"width": 1, "height": 1, "doorType": "clear", "latchCu": "1-12", "usbPorts": [], "rfidAntenna": 12, "rfidTags": []},
+        {"width": 1, "height": 1, "doorType": "clear", "latchCu": "1-13", "usbPorts": [{"port": "1-14", "device": "Datalogic-Memor10"}, {"port": "1-15", "device": "Charging-Cradle"}], "rfidAntenna": 13, "rfidTags": ["E280116060000204FF0D0013"]},
+        {"width": 1, "height": 1, "doorType": "clear", "latchCu": "1-14", "usbPorts": [], "rfidAntenna": 14, "rfidTags": ["TAG-VALPO-0014-BCDE", "TAG-VALPO-0014-BCDF"]},
+        {"width": 1, "height": 1, "doorType": "clear", "latchCu": "1-15", "usbPorts": [{"port": "1-16", "device": "Walkie-Talkie-Motorola"}], "rfidAntenna": 15, "rfidTags": []},
+        {"width": 1, "height": 1, "doorType": "clear", "latchCu": "1-16", "usbPorts": [{"port": "2-1", "device": "iPhone-14"}, {"port": "2-2", "device": "MagSafe-Charger"}], "rfidAntenna": 16, "rfidTags": ["E280116060000204DEAD0016"]},
+        {"width": 1, "height": 2, "doorType": "clear", "latchCu": "1-17", "usbPorts": [{"port": "2-3", "device": "Surface-Go-3"}], "rfidAntenna": 17, "rfidTags": ["E28011606000020412AB1701", "E28011606000020412AB1702", "E28011606000020412AB1703"]},
+        {"width": 1, "height": 2, "doorType": "clear", "latchCu": "1-18", "usbPorts": [], "rfidAntenna": 18, "rfidTags": []},
+        {"width": 1, "height": 2, "doorType": "clear", "latchCu": "1-19", "usbPorts": [{"port": "2-4", "device": "Ruggedized-Tablet-A"}, {"port": "2-5", "device": "Ruggedized-Tablet-B"}], "rfidAntenna": 19, "rfidTags": ["E280116060000204BEEF0019"]},
+        {"width": 1, "height": 2, "doorType": "clear", "latchCu": "1-20", "usbPorts": [{"port": "2-6", "device": "Body-Cam-Axon-3"}], "rfidAntenna": 20, "rfidTags": ["AXON-CAM-SN-0020-7788"]}
+      ]
+    },
+    {
+      "columnId": 2,
+      "compartments": [
+        {"isTerminal": true, "width": 2, "height": 4, "hasRfidTap": true},
+        {"width": 1, "height": 2, "doorType": "clear", "latchCu": "1-21", "usbPorts": [{"port": "2-7", "device": "iPad-Pro-12.9"}], "rfidAntenna": 21, "rfidTags": ["E2801160600002041CAFE021"]},
+        {"width": 1, "height": 2, "doorType": "clear", "latchCu": "1-22", "usbPorts": [], "rfidAntenna": 22, "rfidTags": ["TAG-VALPO-0022-DEAD", "TAG-VALPO-0022-BEEF"]},
+        {"width": 1, "height": 2, "doorType": "clear", "latchCu": "1-23", "usbPorts": [{"port": "2-8", "device": "Zebra-MC9300"}, {"port": "2-9", "device": "MC9300-Battery"}], "rfidAntenna": 23, "rfidTags": []},
+        {"width": 1, "height": 2, "doorType": "clear", "latchCu": "1-24", "usbPorts": [{"port": "2-10", "device": "Tough-Pad-FZ-G1"}], "rfidAntenna": 24, "rfidTags": ["E2801160600002041FZG10024"]},
+        {"width": 1, "height": 2, "doorType": "clear", "latchCu": "1-25", "usbPorts": [], "rfidAntenna": 25, "rfidTags": []},
+        {"width": 1, "height": 2, "doorType": "clear", "latchCu": "1-26", "usbPorts": [{"port": "2-11", "device": "GPS-Garmin-66"}, {"port": "2-12", "device": "Sat-Phone-Iridium"}], "rfidAntenna": 26, "rfidTags": ["GPS-UNIT-0026-AA", "SATPHONE-0026-BB"]},
+        {"width": 1, "height": 2, "doorType": "clear", "latchCu": "1-27", "usbPorts": [{"port": "2-13", "device": "Thermal-Imager-FLIR"}], "rfidAntenna": 27, "rfidTags": ["E280116060000204F11R0027"]},
+        {"width": 1, "height": 2, "doorType": "clear", "latchCu": "1-28", "usbPorts": [], "rfidAntenna": 28, "rfidTags": ["TAG-VALPO-0028-ABCD"]}
+      ]
+    },
+    {
+      "columnId": 3,
+      "compartments": [
+        {"width": 1, "height": 12, "doorType": "clear", "latchCu": "1-29", "usbPorts": [{"port": "2-14", "device": "Rifle-Cleaning-Kit"}, {"port": "2-15", "device": "Optics-Kit"}, {"port": "2-16", "device": "Maintenance-Light"}], "rfidAntenna": 29, "rfidTags": ["E28011606000020429000001", "E28011606000020429000002", "E28011606000020429000003", "E28011606000020429000004"]},
+        {"width": 1, "height": 12, "doorType": "clear", "latchCu": "1-30", "usbPorts": [{"port": "3-1", "device": "Drone-Mavic-3-Charger"}], "rfidAntenna": 30, "rfidTags": ["DRONE-MAVIC3-SN-A123", "DRONE-BATTERY-001", "DRONE-BATTERY-002"]}
+      ]
+    },
+    {
+      "columnId": 4,
+      "compartments": [
+        {"width": 2, "height": 4, "doorType": "clear", "latchCu": "1-31", "usbPorts": [{"port": "3-2", "device": "Defibrillator-AED"}, {"port": "3-3", "device": "Vitals-Monitor"}], "rfidAntenna": 31, "rfidTags": ["AED-UNIT-VLPO-0031"]},
+        {"width": 1, "height": 8, "doorType": "clear", "latchCu": "1-32", "usbPorts": [], "rfidAntenna": 32, "rfidTags": ["E28011606000020432AAAAAA", "E28011606000020432BBBBBB"]},
+        {"width": 1, "height": 8, "doorType": "clear", "latchCu": "1-33", "usbPorts": [{"port": "3-4", "device": "Night-Vision-PVS-14"}, {"port": "3-5", "device": "Helmet-Mount"}, {"port": "3-6", "device": "Battery-CR123-Pack"}], "rfidAntenna": 33, "rfidTags": []}
+      ]
+    },
+    {
+      "columnId": 5,
+      "compartments": [
+        {"width": 1, "height": 2, "doorType": "clear", "latchCu": "1-34", "usbPorts": [{"port": "3-7", "device": "Radio-APX-6000"}], "rfidAntenna": 34, "rfidTags": ["APX6000-SN-034-FF01"]},
+        {"width": 1, "height": 2, "doorType": "clear", "latchCu": "1-35", "usbPorts": [], "rfidAntenna": 35, "rfidTags": []},
+        {"width": 1, "height": 2, "doorType": "clear", "latchCu": "1-36", "usbPorts": [{"port": "3-8", "device": "Taser-7"}, {"port": "3-9", "device": "Taser-Cartridge-Pack"}], "rfidAntenna": 36, "rfidTags": ["TASER7-SN-036-AB12", "TASER-CART-036-AB13"]},
+        {"width": 1, "height": 2, "doorType": "clear", "latchCu": "1-37", "usbPorts": [{"port": "3-10", "device": "Body-Cam-Axon-3"}], "rfidAntenna": 37, "rfidTags": ["AXON-CAM-SN-0037-1234"]},
+        {"width": 1, "height": 2, "doorType": "clear", "latchCu": "1-38", "usbPorts": [], "rfidAntenna": 38, "rfidTags": ["E2801160600002043800FACE"]},
+        {"width": 1, "height": 2, "doorType": "clear", "latchCu": "1-39", "usbPorts": [{"port": "3-11", "device": "Handheld-LPR-Scanner"}], "rfidAntenna": 39, "rfidTags": []},
+        {"width": 1, "height": 2, "doorType": "clear", "latchCu": "1-40", "usbPorts": [{"port": "3-12", "device": "iPad-Air-A2316"}, {"port": "3-13", "device": "Stylus-Pencil-2"}], "rfidAntenna": 40, "rfidTags": ["E28011606000020440DAD401", "E28011606000020440DAD402"]},
+        {"width": 1, "height": 2, "doorType": "clear", "latchCu": "1-41", "usbPorts": [], "rfidAntenna": 41, "rfidTags": []},
+        {"width": 1, "height": 2, "doorType": "clear", "latchCu": "1-42", "usbPorts": [{"port": "3-14", "device": "Pelican-Case-1450"}], "rfidAntenna": 42, "rfidTags": ["PELICAN-1450-VLPO-0042"]},
+        {"width": 1, "height": 2, "doorType": "clear", "latchCu": "1-43", "usbPorts": [{"port": "3-15", "device": "Sonim-XP8"}], "rfidAntenna": 43, "rfidTags": ["SONIM-XP8-IMEI-043-7799"]},
+        {"width": 1, "height": 2, "doorType": "clear", "latchCu": "1-44", "usbPorts": [], "rfidAntenna": 44, "rfidTags": ["TAG-VALPO-0044-1A", "TAG-VALPO-0044-2B", "TAG-VALPO-0044-3C"]},
+        {"width": 1, "height": 2, "doorType": "clear", "latchCu": "1-45", "usbPorts": [{"port": "3-16", "device": "Bolt-Cutter-Set"}], "rfidAntenna": 45, "rfidTags": []}
+        ]
+    },
+    {
+      "columnId": 6,
+      "compartments": [
+        {"width": 2, "height": 2, "doorType": "clear", "latchCu": "1-46", "usbPorts": [{"port": "4-1", "device": "Trauma-Kit-Alpha"}, {"port": "4-2", "device": "Trauma-Kit-Bravo"}], "rfidAntenna": 46, "rfidTags": ["MED-KIT-VLPO-0046-A", "MED-KIT-VLPO-0046-B"]},
+        {"width": 2, "height": 2, "doorType": "clear", "latchCu": "1-47", "usbPorts": [{"port": "4-3", "device": "Ballistic-Shield-MK2"}], "rfidAntenna": 47, "rfidTags": ["E2801160600002044700DEAD"]},
+        {"width": 2, "height": 2, "doorType": "clear", "latchCu": "1-48", "usbPorts": [], "rfidAntenna": 48, "rfidTags": []},
+        {"width": 2, "height": 2, "doorType": "clear", "latchCu": "1-49", "usbPorts": [{"port": "4-4", "device": "Breaching-Tool-Halligan"}, {"port": "4-5", "device": "Breaching-Tool-Ram"}, {"port": "4-6", "device": "Breaching-Light"}], "rfidAntenna": 49, "rfidTags": ["BREACH-HALL-0049", "BREACH-RAM-0049", "BREACH-LITE-0049"]},
+        {"width": 2, "height": 2, "doorType": "clear", "latchCu": "1-50", "usbPorts": [{"port": "4-7", "device": "K9-Tracker-Collar"}], "rfidAntenna": 50, "rfidTags": ["K9-COLLAR-REX-050-FFEE"]},
+        {"width": 2, "height": 2, "doorType": "clear", "latchCu": "1-51", "usbPorts": [{"port": "4-8", "device": "Surveillance-Kit-Long"}, {"port": "4-9", "device": "Tripod-Manfrotto"}], "rfidAntenna": 51, "rfidTags": []}
+      ]
+    },
+    {
+      "columnId": 7,
+      "compartments": [
+        {"width": 2, "height": 4, "doorType": "clear", "latchCu": "1-52", "usbPorts": [{"port": "4-10", "device": "Drone-Mavic-3-Body"}, {"port": "4-11", "device": "Drone-Controller"}, {"port": "4-12", "device": "Drone-Spare-Props"}], "rfidAntenna": 52, "rfidTags": ["DRONE-BODY-052-AAA1", "DRONE-CTRL-052-AAA2"]},
+        {"width": 2, "height": 4, "doorType": "clear", "latchCu": "1-53", "usbPorts": [], "rfidAntenna": 53, "rfidTags": ["E28011606000020453FACE01", "E28011606000020453FACE02", "E28011606000020453FACE03"]},
+        {"width": 2, "height": 4, "doorType": "clear", "latchCu": "1-54", "usbPorts": [{"port": "4-13", "device": "Robot-IED-Recon"}, {"port": "4-14", "device": "Robot-Battery-Spare"}, {"port": "4-15", "device": "Robot-Tether-Reel"}, {"port": "4-16", "device": "Robot-Diagnostic-Tablet"}], "rfidAntenna": 54, "rfidTags": ["IED-ROBOT-SN-054-ZULU"]}
+      ]
+    }
+  ]
+}

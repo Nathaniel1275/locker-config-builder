@@ -1,0 +1,86 @@
+{
+  "smartLockerName": "TEMPLATE-001",
+  "smartLockerSerial": "template-example",
+  "baseHeight": 2,
+  "compartmentCount": 4,
+  "latchCount": 4,
+  "lock": {
+    "controllers": [
+      {
+        "cu": "1",
+        "latchCount": 4
+      }
+    ]
+  },
+  "power": {
+    "controllers": [
+      {
+        "circuitId": "1",
+        "voltage": 120,
+        "outletCount": 4
+      }
+    ]
+  },
+  "usb": {
+    "controllers": [
+      {
+        "serial": "1",
+        "portCount": 4
+      }
+    ]
+  },
+  "rfid": {
+    "readers": [
+      {
+        "id": "AdvanReader-template",
+        "portCount": 4,
+        "ports": [
+          {
+            "port": 1,
+            "multiplexer": {
+              "id": "1",
+              "portCount": 16,
+              "ports": [
+                {"port": 1, "antenna": {"id": 1}},
+                {"port": 2, "antenna": {"id": 2}},
+                {"port": 3, "antenna": {"id": 3}},
+                {"port": 4, "antenna": {"id": 4}},
+                {"port": 5},
+                {"port": 6},
+                {"port": 7},
+                {"port": 8},
+                {"port": 9},
+                {"port": 10},
+                {"port": 11},
+                {"port": 12},
+                {"port": 13},
+                {"port": 14},
+                {"port": 15},
+                {"port": 16}
+              ]
+            }
+          },
+          {"port": 2},
+          {"port": 3},
+          {"port": 4}
+        ]
+      }
+    ]
+  },
+  "columns": [
+    {
+      "columnId": 1,
+      "compartments": [
+        {"width": 1, "height": 2, "doorType": "solid", "latchCu": "1-1", "powerOutlet": "1-1", "isPluggedIn": false, "usbPorts": [{"port": "1-1", "device": ""}], "rfidAntenna": 1, "rfidTags": []},
+        {"width": 1, "height": 2, "doorType": "solid", "latchCu": "1-2", "powerOutlet": "1-2", "isPluggedIn": false, "usbPorts": [{"port": "1-2", "device": ""}], "rfidAntenna": 2, "rfidTags": []}
+      ]
+    },
+    {
+      "columnId": 2,
+      "compartments": [
+        {"width": 1, "height": 2, "doorType": "solid", "latchCu": "1-3", "powerOutlet": "1-3", "isPluggedIn": false, "usbPorts": [{"port": "1-3", "device": ""}], "rfidAntenna": 3, "rfidTags": []},
+        {"width": 1, "height": 2, "doorType": "solid", "latchCu": "1-4", "powerOutlet": "1-4", "isPluggedIn": false, "usbPorts": [{"port": "1-4", "device": ""}], "rfidAntenna": 4, "rfidTags": []}
+      ]
+    }
+  ]
+}

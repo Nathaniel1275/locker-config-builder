@@ -1,0 +1,493 @@
+{
+  "smartLockerName": "Athrex",
+  "smartLockerSerial": "234939393",
+  "baseHeight": 8,
+  "compartmentCount": 29,
+  "latchCount": 29,
+  "lock": {
+    "controllers": [
+      {
+        "cu": "1",
+        "latchCount": 29
+      }
+    ]
+  },
+  "columns": [
+    {
+      "columnId": 1,
+      "compartments": [
+        {
+          "width": 1,
+          "height": 2,
+          "doorType": "clear",
+          "latchCu": "1-1",
+          "rfidAntenna": 1
+        },
+        {
+          "width": 1,
+          "height": 2,
+          "doorType": "clear",
+          "latchCu": "1-7",
+          "rfidAntenna": 7
+        },
+        {
+          "width": 1,
+          "height": 2,
+          "doorType": "clear",
+          "latchCu": "1-2",
+          "rfidAntenna": 2
+        },
+        {
+          "width": 1,
+          "height": 2,
+          "doorType": "clear",
+          "latchCu": "1-8",
+          "rfidAntenna": 8
+        },
+        {
+          "width": 1,
+          "height": 2,
+          "doorType": "clear",
+          "latchCu": "1-3",
+          "rfidAntenna": 3
+        },
+        {
+          "width": 1,
+          "height": 2,
+          "doorType": "clear",
+          "latchCu": "1-9",
+          "rfidAntenna": 9
+        },
+        {
+          "width": 1,
+          "height": 2,
+          "doorType": "clear",
+          "latchCu": "1-4",
+          "rfidAntenna": 4
+        },
+        {
+          "width": 1,
+          "height": 2,
+          "doorType": "clear",
+          "latchCu": "1-10",
+          "rfidAntenna": 10
+        },
+        {
+          "width": 1,
+          "height": 2,
+          "doorType": "clear",
+          "latchCu": "1-5",
+          "rfidAntenna": 5
+        },
+        {
+          "width": 1,
+          "height": 2,
+          "doorType": "clear",
+          "latchCu": "1-11",
+          "rfidAntenna": 11
+        },
+        {
+          "width": 1,
+          "height": 2,
+          "doorType": "clear",
+          "latchCu": "1-6",
+          "rfidAntenna": 6
+        },
+        {
+          "width": 1,
+          "height": 2,
+          "doorType": "clear",
+          "latchCu": "1-12",
+          "rfidAntenna": 12
+        }
+      ]
+    },
+    {
+      "columnId": 2,
+      "compartments": [
+        {
+          "isTerminal": true,
+          "width": 2,
+          "height": 4
+        },
+        {
+          "width": 1,
+          "height": 2,
+          "doorType": "clear",
+          "latchCu": "1-13",
+          "rfidAntenna": 13
+        },
+        {
+          "width": 1,
+          "height": 2,
+          "doorType": "clear",
+          "latchCu": "1-17",
+          "rfidAntenna": 17
+        },
+        {
+          "width": 1,
+          "height": 2,
+          "doorType": "clear",
+          "latchCu": "1-14",
+          "rfidAntenna": 14
+        },
+        {
+          "width": 1,
+          "height": 2,
+          "doorType": "clear",
+          "latchCu": "1-18",
+          "rfidAntenna": 18
+        },
+        {
+          "width": 1,
+          "height": 2,
+          "doorType": "clear",
+          "latchCu": "1-15",
+          "rfidAntenna": 15
+        },
+        {
+          "width": 1,
+          "height": 2,
+          "doorType": "clear",
+          "latchCu": "1-19",
+          "rfidAntenna": 19
+        },
+        {
+          "width": 1,
+          "height": 2,
+          "doorType": "clear",
+          "latchCu": "1-16",
+          "rfidAntenna": 16
+        },
+        {
+          "width": 1,
+          "height": 2,
+          "doorType": "clear",
+          "latchCu": "1-20",
+          "rfidAntenna": 20
+        }
+      ]
+    },
+    {
+      "columnId": 3,
+      "compartments": [
+        {
+          "width": 2,
+          "height": 4,
+          "doorType": "clear",
+          "latchCu": "1-21",
+          "usbPorts": [
+            {
+              "port": "1-1",
+              "device": ""
+            }
+          ]
+        },
+        {
+          "width": 2,
+          "height": 4,
+          "doorType": "clear",
+          "latchCu": "1-22",
+          "usbPorts": [
+            {
+              "port": "1-2",
+              "device": ""
+            }
+          ]
+        },
+        {
+          "width": 2,
+          "height": 4,
+          "doorType": "clear",
+          "latchCu": "1-23",
+          "usbPorts": [
+            {
+              "port": "1-3",
+              "device": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "columnId": 4,
+      "compartments": [
+        {
+          "width": 2,
+          "height": 4,
+          "doorType": "clear",
+          "latchCu": "1-24",
+          "usbPorts": [
+            {
+              "port": "1-4",
+              "device": ""
+            }
+          ]
+        },
+        {
+          "width": 2,
+          "height": 4,
+          "doorType": "clear",
+          "latchCu": "1-25",
+          "usbPorts": [
+            {
+              "port": "1-5",
+              "device": ""
+            }
+          ]
+        },
+        {
+          "width": 2,
+          "height": 4,
+          "doorType": "clear",
+          "latchCu": "1-26",
+          "usbPorts": [
+            {
+              "port": "1-6",
+              "device": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "columnId": 5,
+      "compartments": [
+        {
+          "width": 2,
+          "height": 4,
+          "doorType": "clear",
+          "latchCu": "1-27",
+          "usbPorts": [
+            {
+              "port": "1-7",
+              "device": ""
+            }
+          ]
+        },
+        {
+          "width": 2,
+          "height": 4,
+          "doorType": "clear",
+          "latchCu": "1-28",
+          "usbPorts": [
+            {
+              "port": "1-8",
+              "device": ""
+            }
+          ]
+        },
+        {
+          "width": 2,
+          "height": 4,
+          "doorType": "clear",
+          "latchCu": "1-29",
+          "usbPorts": [
+            {
+              "port": "1-9",
+              "device": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "usb": {
+    "controllers": [
+      {
+        "serial": "1",
+        "portCount": 9
+      }
+    ]
+  },
+  "rfid": {
+    "readers": [
+      {
+        "id": "AdvanReader-1",
+        "portCount": 4,
+        "ports": [
+          {
+            "port": 1,
+            "multiplexer": {
+              "id": "1",
+              "portCount": 16,
+              "ports": [
+                {
+                  "port": 1,
+                  "antenna": {
+                    "id": 1
+                  }
+                },
+                {
+                  "port": 2,
+                  "antenna": {
+                    "id": 2
+                  }
+                },
+                {
+                  "port": 3,
+                  "antenna": {
+                    "id": 3
+                  }
+                },
+                {
+                  "port": 4,
+                  "antenna": {
+                    "id": 4
+                  }
+                },
+                {
+                  "port": 5,
+                  "antenna": {
+                    "id": 5
+                  }
+                },
+                {
+                  "port": 6,
+                  "antenna": {
+                    "id": 6
+                  }
+                },
+                {
+                  "port": 7,
+                  "antenna": {
+                    "id": 7
+                  }
+                },
+                {
+                  "port": 8,
+                  "antenna": {
+                    "id": 8
+                  }
+                },
+                {
+                  "port": 9,
+                  "antenna": {
+                    "id": 9
+                  }
+                },
+                {
+                  "port": 10,
+                  "antenna": {
+                    "id": 10
+                  }
+                },
+                {
+                  "port": 11,
+                  "antenna": {
+                    "id": 11
+                  }
+                },
+                {
+                  "port": 12,
+                  "antenna": {
+                    "id": 12
+                  }
+                },
+                {
+                  "port": 13,
+                  "antenna": {
+                    "id": 13
+                  }
+                },
+                {
+                  "port": 14,
+                  "antenna": {
+                    "id": 14
+                  }
+                },
+                {
+                  "port": 15,
+                  "antenna": {
+                    "id": 15
+                  }
+                },
+                {
+                  "port": 16,
+                  "antenna": {
+                    "id": 16
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "port": 2,
+            "multiplexer": {
+              "id": "2",
+              "portCount": 16,
+              "ports": [
+                {
+                  "port": 1,
+                  "antenna": {
+                    "id": 17
+                  }
+                },
+                {
+                  "port": 2,
+                  "antenna": {
+                    "id": 18
+                  }
+                },
+                {
+                  "port": 3,
+                  "antenna": {
+                    "id": 19
+                  }
+                },
+                {
+                  "port": 4,
+                  "antenna": {
+                    "id": 20
+                  }
+                },
+                {
+                  "port": 5
+                },
+                {
+                  "port": 6
+                },
+                {
+                  "port": 7
+                },
+                {
+                  "port": 8
+                },
+                {
+                  "port": 9
+                },
+                {
+                  "port": 10
+                },
+                {
+                  "port": 11
+                },
+                {
+                  "port": 12
+                },
+                {
+                  "port": 13
+                },
+                {
+                  "port": 14
+                },
+                {
+                  "port": 15
+                },
+                {
+                  "port": 16
+                }
+              ]
+            }
+          },
+          {
+            "port": 3
+          },
+          {
+            "port": 4
+          }
+        ]
+      }
+    ]
+  }
+}
